@@ -10,10 +10,9 @@ This space is dedicated to documenting everything related to mechanical and Hall
 
 ```text
 ├── README.md
-├── builds/             # Custom keyboard build logs, soldering/modding notes & parts lists
 ├── switches/           # Mechanical & Hall-Effect switch comparisons and typing impressions
-│   └── ags-radiant-he-vs-akko-glare.md
-└── reviews/            # Long-term daily driver reviews, keycaps & desk setup notes
+    └── ags-radiant-he-vs-akko-glare.md
+
 ```
 
 ---

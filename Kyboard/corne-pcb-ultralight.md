@@ -26,7 +26,8 @@ I ordered the **Corne PCB Ultralight** and soldered **Mill-Max compatible socket
 
 ## 📸 Build Photos
 
-> *Add build photos here (e.g., `![Corne PCB Ultralight](./images/corne-ultralight.jpg)`)*
+<img width="3072" height="4096" alt="IMG_20261208_212206183" src="https://github.com/user-attachments/assets/18d17ce3-1bae-4219-959a-3382d309ebf3" />
+<img width="4096" height="3072" alt="IMG_20261212_210022005" src="https://github.com/user-attachments/assets/0b709efa-076f-4469-928c-7564fcb35288" />
 
 ---
 
